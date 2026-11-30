@@ -3,30 +3,133 @@ title: Changelog
 description: Discover the latest updates in NeuralSeek's changelog! From new out-of-the-box integrations supporting the market's leading models, to new no-code toolsets for building AI Agents in mAIstro, stay in the know on NeuralSeek's powerful new releases that elevate your AI experience.
 ---
 
+## November - 2026 
+
+**New features**
+
+  - Autonomous agents in mAIstro. The new Autonomous Agent node can call other nodes, saved agents, and registries as tools, check write actions with Action Risk, and pause for human approval. Runs can be replayed step by step and saved as reusable agents.
+  - Agentic search lets Seek use an agent to search your knowledge. Agentic search agents and virtual knowledge bases also receive Seek personalization values.
+  - Seek Bias Detector and Agent Bias Detector pages in Governance test responses across fairness categories and chart any potential issues.
+  - mAIstro version history lets you review, restore, and download saved agent versions and view their changes and run logs.
+  - New knowledge base mAIstro helper nodes for OpenSearch, Kendra, ChromaDB, Milvus, Bedrock, and IBM Content-Aware Storage.
+  - On-prem deployments can now provide managed LLMs to every instance.
+
+**Updates**
+
+  - Improved tool calling for Claude on Bedrock and for reasoning models.
+
+## October - 2026 
+
+**New features**
+
+  - in-mAIstro chat lets you build and edit agents conversationally.
+  - Password-protected PDFs can now be read in uploads and PDF Loop.
+  - The Helm chart for Kubernetes deployments is now published as an OCI artifact.
+
+**Updates**
+
+  - Improved log filters for Seek and mAIstro.
+  - The mAIstro debug pane can export a full execution and link to sub-agent runs from their steps.
+  - PDFs with CCITT, JBIG2, and JPEG2000 images now render correctly.
+  - File uploads are now recorded in the System Log.
+
+**On-prem upgrade notes**
+
+  - Existing container installs without SSO configured must set `NS_AUTH_MODE=none` when upgrading to this release (v2.1.121 or later).
+
+## September - 2026 
+
+**New features**
+
+  - Added RBAC support for on-prem installs.
+  - New search nodes for Oxylabs, Bright Data, Firecrawl, and Tavily.
+  - New OneDrive and Outlook Calendar steps join email draft support for Gmail and Outlook.
+  - A new Select LLM node automatically chooses the best configured language model for each task.
+  - IBM Content-Aware Storage added as a knowledge base.
+  - New System Logs page. Find issue/error reporting here from LLM issues to scheduled run reports, where a UI/error message is not possible.
+
+**Updates**
+
+  - Workflow loops now automatically include an End Loop step when created.
+  - More reliable corporate logging.
+  - Email templates now support attachments.
+  - Light mode now covers Chat, Entity Extraction, and loading screens.
+
+## August - 2026 
+
+**New features**
+
+  - mAIstro now includes a Rate Limit node to cap agent usage by user, IP, or email.
+  - New context compression nodes let agents deduplicate logs and compact JSON for downstream steps.
+  - Email management nodes let agents send, list, and manage mailboxes across IMAP, POP3, Gmail, and Microsoft 365.
+  - ChromaDB can now be used as a knowledge base source.
+  - Post-seek hooks let you run a selected agent automatically after each Seek response.
+  - New guardrails help evaluate sentiment and action risk in agent workflows.
+  - Agent runs can now be monitored live and stopped from the Agent Task Manager.
+  - RSS feeds can now be converted to Markdown.
+
+**Updates**
+
+  - Governance now uses LLM Stats pricing data for supported model cost estimates.
+  - Sub-agents can now inherit session context for cross-turn memory in nested workflows.
+  - Light + Dark mode is now available across Home, Seek, Knowledge, Run Agents, NeuralEdit, and APIs & Integrations.
+  - PDFs now render page by page for faster iteration on large files.
+
 ## July - 2026 
 
 **New features**
 
-  - Updated Governance charting and dozens of new charts.
-  - neuralEdit enhancements for rich text & HTML editing.
-  - mAIstro auto-enhance
+  - Agent Marketplace. A new space to find and share agents.
+  - A new Convert to Markdown node extracts text from Office and other documents.
+
+**Updates**
+
+  - Updated Governance charting with dozens of new charts and faster rendering of large datasets.
+  - Redesigned mAIstro editor with dark mode.
+  - mAIstro debugger pins pause the engine and save its state, with export and import.
+  - SharePoint sync now captures document permissions and supports metadata filtering in queries.
+  - Knowledge Base searches now support advanced filters for OpenSearch.
+  - The Agent Visualizer now shows running agents and how data flows between their nodes.
     
 ## June - 2026 
 
 **New features**
 
-  - API key expiration and custom scoping.
-  - mAIstro breakpoint / step debugger - single-step thru a flow to debug.
-  - Image-based PII redaction
+  - The mAIstro visual editor now supports breakpoints, step-through execution, variable inspection, and AI-assisted debugging.
+  - mAIstro auto-enhance - suggests edits to your open Agent.
+  - API keys can now expire and be scoped to limit access by use case.
+  - Agents can now permanently redact PII from images using a new image redaction node.
+  - Agents can now validate data with the new Schema Check node.
+  - SharePoint Online can now sync documents in the background into NeuralSeek Knowledge Bases or Elasticsearch on a schedule.
+  - Knowledge Base searches now support advanced filters for Pinecone, Milvus, and Postgres.
+  - New Exa search integration in mAIstro.
+  - Container deployments have new auth configuration modes.
+
+**Updates**
+
+  - NeuralEdit now supports rich text and HTML editing.
+  - PDF processing now captures links from pages, markdown, plain text.
+  - REST calls can now include pinned certificates for secure API integrations.
+  - MCP support now includes ready-to-use marketplace agents and a starter loop for multi-step tool use.
+  - Categories can now generate AI-assisted descriptions from the configuration page.
+  - Corporate logging now works with serverless Elastic instances.
 
 ## May - 2026 
 
 **New features**
 
   - Announcing NeuralEdit! NeuralEdit is our chat-assisted file & document creation and editing tool. It leverages mAIstro agents under the covers to deep research, take actions, and create and edit documents.
-  - Excel file generation
-  - Agent Visualizer. Now you can see all mAIstro agent realationships and inter-dependencies on a visual flow diagram.
-  - New LLM's from Google, OpenAI, and Anthropic
+  - Agents can now generate formatted Excel spreadsheets with sheets, tables, formulas, filters, and cell styling.
+  - Agent Visualizer. Now you can see all mAIstro agent relationships and inter-dependencies on a visual flow diagram.
+  - Cassandra and Presto data connections are now available.
+
+**Updates**
+
+  - New LLM's from Google, OpenAI, Azure, and Anthropic
+  - Variable Loop can now process multiple items at once for batch workflows.
+  - PowerPoint generation now supports Japanese-language decks and CJK text rendering.
+  - Improved parsing of Word, PowerPoint, and Excel files, including chart and spreadsheet text.
+  - SharePoint sync now retries automatically when Microsoft Graph throttles requests.
 
     
 ## April - 2026 
@@ -94,6 +197,10 @@ description: Discover the latest updates in NeuralSeek's changelog! From new out
   - Custom Governance Guardrails - add pre and post LLM govenance agents to a Seek flow as guardrails to modify or alter anything in the Seek process
   - Dynamic Personalization Agents - use mAIstro agents to do context personalization in Seek
   - Chat SDK improvements
+  - OpenAI Chat Completion endpoint replacement - directly replace an OpenAI-compatible endpoint with NeuralSeek's Seek platform with minimal code changes.
+  - Replay and Logging Agent - replay and log data from your instance for short-term windows, with options to land logs in custom destinations.
+  - Recent and Most Used section in mAIstro for quick access to frequently used nodes.
+  - Slack integration - directly integrate NeuralSeek with Slack.
 
 ## October - 2025 
 

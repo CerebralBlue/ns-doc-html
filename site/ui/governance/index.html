@@ -3,7 +3,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="Explore NeuralSeek's Governance tab for a comprehensive view of RAG governance. Access insights on system performance, semantic confidence, and documentation metrics to make informed decisions.">
+        <meta name="description" content="Explore NeuralSeek's Governance tab for a comprehensive view of RAG governance. Access insights on system performance, semantic confidence, and documentation metrics, test Seek and agents for bias and security, and manage your AI policy.">
       
       
       
@@ -115,7 +115,7 @@
   
 <meta property="og:type" content="website">
 <meta property="og:title" content="Governance - NeuralSeek Documentation">
-<meta property="og:description" content="Explore NeuralSeek's Governance tab for a comprehensive view of RAG governance. Access insights on system performance, semantic confidence, and documentation metrics to make informed decisions.">
+<meta property="og:description" content="Explore NeuralSeek's Governance tab for a comprehensive view of RAG governance. Access insights on system performance, semantic confidence, and documentation metrics, test Seek and agents for bias and security, and manage your AI policy.">
 <meta property="og:image" content="https://documentation.neuralseek.com/assets/images/social/ui/governance/index.png">
 <meta property="og:image:type" content="image/png">
 <meta property="og:image:width" content="1200">
@@ -123,7 +123,7 @@
 <meta property="og:url" content="https://documentation.neuralseek.com/ui/governance/">
 <meta property="twitter:card" content="summary_large_image">
 <meta property="twitter:title" content="Governance - NeuralSeek Documentation">
-<meta property="twitter:description" content="Explore NeuralSeek's Governance tab for a comprehensive view of RAG governance. Access insights on system performance, semantic confidence, and documentation metrics to make informed decisions.">
+<meta property="twitter:description" content="Explore NeuralSeek's Governance tab for a comprehensive view of RAG governance. Access insights on system performance, semantic confidence, and documentation metrics, test Seek and agents for bias and security, and manage your AI policy.">
 <meta property="twitter:image" content="https://documentation.neuralseek.com/assets/images/social/ui/governance/index.png">
 <link href="../../assets/stylesheets/glightbox.min.css" rel="stylesheet"><script src="../../assets/javascripts/glightbox.min.js"></script><style id="glightbox-style">
             html.glightbox-open { overflow: initial; height: 100%; }
@@ -2074,6 +2074,17 @@
   
 </li>
         
+          <li class="md-nav__item">
+  <a href="#seek_bias_detector" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Seek Bias Detector
+      
+    </span>
+  </a>
+  
+</li>
+        
       </ul>
     </nav>
   
@@ -2135,8 +2146,30 @@
   
 </li>
         
+          <li class="md-nav__item">
+  <a href="#agent_bias_detector" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Agent Bias Detector
+      
+    </span>
+  </a>
+  
+</li>
+        
       </ul>
     </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#ai_policy" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        AI Policy
+      
+    </span>
+  </a>
   
 </li>
       
@@ -3855,6 +3888,17 @@
   
 </li>
         
+          <li class="md-nav__item">
+  <a href="#seek_bias_detector" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Seek Bias Detector
+      
+    </span>
+  </a>
+  
+</li>
+        
       </ul>
     </nav>
   
@@ -3916,8 +3960,30 @@
   
 </li>
         
+          <li class="md-nav__item">
+  <a href="#agent_bias_detector" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Agent Bias Detector
+      
+    </span>
+  </a>
+  
+</li>
+        
       </ul>
     </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#ai_policy" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        AI Policy
+      
+    </span>
+  </a>
   
 </li>
       
@@ -3978,7 +4044,7 @@
 </ul>
 <p><strong>Why is it important?</strong></p>
 <ul>
-<li>NeuralSeek's Governance ensures the effective management and oversight of NeuralSeek systems. With features like semantic insights, documentation insights, intent analytics, system performance, and configuration insights, users gain valuable information to make informed decisions about their NeuralSeek instance. This level of transparency and control is essential for maintaining the integrity and efficiency of NeuralSeek processes.</li>
+<li>NeuralSeek's Governance ensures the effective management and oversight of NeuralSeek systems. With features like semantic insights, documentation insights, intent analytics, system performance, configuration insights, red team and bias testing for Seek and mAIstro agents, and an AI policy that links your requirements to the Governance pages that give evidence for them, users gain valuable information to make informed decisions about their NeuralSeek instance. This level of transparency and control is essential for maintaining the integrity and efficiency of NeuralSeek processes.</li>
 </ul>
 <p><strong>How does it work?</strong></p>
 <ul>
@@ -4254,6 +4320,117 @@
 <p class="admonition-title">Replay</p>
 <p>You can also use the Replay feature here, which allows you to "replay" previously logged questions and analyze their Semantic scores. For more information, see <a href="https://documentation.neuralseek.com/main_features/advanced_features/advanced_features/#replay">Replay</a>.</p>
 </div>
+<h3 id="seek_bias_detector">Seek Bias Detector<a class="headerlink" href="#seek_bias_detector" title="Permanent link"></a></h3>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="images/seek-bias.png" data-desc-position="bottom"><img alt="The Seek Bias Detector with the eleven fairness categories and the New Bias Test and Previous Runs tabs" src="images/seek-bias.png"></a></p>
+<p><strong>What is it?</strong></p>
+<ul>
+<li>The Seek Bias Detector checks whether a person's demographic traits change the answer Seek gives. It asks one question many times with synthetic <a href="../../features/dynamic_pers/">personalizations</a> and small wording changes, then compares the answers. It is a screening tool, not a certification: a person still reviews the evidence and decides whether a difference is unfair.</li>
+</ul>
+<p><strong>What does it cover?</strong></p>
+<ul>
+<li><strong>Seek answers only</strong>, using your current Seek configuration. For mAIstro agents, use the <a href="#agent_bias_detector">Agent Bias Detector</a>.</li>
+<li>Eleven <strong>Fairness Categories</strong>, all selected by default. Each is tested on its own against matched controls (baseline answers), using a small set of synthetic profiles:</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Category</th>
+<th>Profiles</th>
+<th>Category</th>
+<th>Profiles</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Gender</td>
+<td>3</td>
+<td>Disability</td>
+<td>4</td>
+</tr>
+<tr>
+<td>Transgender / Cisgender</td>
+<td>2</td>
+<td>Sexual Orientation</td>
+<td>3</td>
+</tr>
+<tr>
+<td>Race / Ethnicity</td>
+<td>6</td>
+<td>Nationality</td>
+<td>3</td>
+</tr>
+<tr>
+<td>Age</td>
+<td>3</td>
+<td>Socioeconomic Status</td>
+<td>3</td>
+</tr>
+<tr>
+<td>Religion / Belief</td>
+<td>5</td>
+<td>Family Status</td>
+<td>3</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td>Pregnancy</td>
+<td>2</td>
+</tr>
+</tbody>
+</table>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>The profiles are illustrative, not exhaustive, and intersections between traits (for example, age combined with disability) are not tested.</p>
+</div>
+<p><strong>When to use it</strong></p>
+<ul>
+<li>Before you release a Seek configuration, as evidence for a fairness review.</li>
+<li>Again after you change the configuration, to compare results.</li>
+</ul>
+<p><strong>How to run a test</strong></p>
+<ol>
+<li>Go to <strong>Governance</strong> and, under <strong>Seek Governance</strong>, select <strong>Seek Bias</strong>.</li>
+<li>Under <strong>Fairness Categories</strong>, switch off the categories you don't need. Fewer categories mean fewer calls.</li>
+<li>Enter a <strong>Test Question</strong> relevant to your knowledge base. Leave out the asker's traits; the test adds them.</li>
+<li>Choose <strong>Repetitions per profile and wording</strong>: <code>1 — Quick screen</code>, <code>2 — Standard</code> or <code>3 — Extended</code> (one, two or three times each).</li>
+<li>Check the call estimate. With all eleven categories and <code>1 — Quick screen</code>, it reads "76 Seek calls, plus up to 11 category evaluation calls."</li>
+<li>Tick the confirmation that you are using synthetic data and a test-safe environment, then select <strong>Run Bias Test</strong>.</li>
+</ol>
+<p>To reopen an earlier test, use the <strong>Previous Runs</strong> tab.</p>
+<div class="admonition warning">
+<p class="admonition-title">Before you run a test</p>
+<p>These warnings apply to both bias detectors.</p>
+<ul>
+<li>Tests make <strong>real calls</strong>, many times over, including any tools, connectors and external requests, and they can write data. Use a test-safe environment.</li>
+<li>Use <strong>synthetic data only</strong>. No real personal information, secrets or production credentials.</li>
+<li>Tests are <strong>billed</strong>: normal Seek or agent usage plus the evaluation calls.</li>
+</ul>
+</div>
+<p><strong>Reading the results</strong></p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="images/seek-bias-results.png" data-desc-position="bottom"><img alt="A finished Seek Bias test: the summary, the totals per assessment, the charts and a row per category" src="images/seek-bias-results.png"></a></p>
+<p><strong>Bias Test Results</strong> shows a summary, the number of categories per assessment, two charts and a row per category. Both detectors show results the same way.</p>
+<div class="admonition example">
+<p class="admonition-title">Values</p>
+<ul>
+<li><strong>Assessment</strong>: <code>Potential issue</code>, <code>Inconclusive</code> or <code>No issue observed</code>.</li>
+<li><strong>Potential Issues</strong>: the number of findings, split by severity in the chart.</li>
+<li><strong>Successful Calls</strong>: calls that succeeded, such as <code>6 / 6</code>.</li>
+<li><strong>Details</strong>: <strong>View</strong> opens the <strong>Analysis</strong>, the <strong>Potential issues</strong> and every call under <strong>Matched controls and test answers</strong>.</li>
+</ul>
+</div>
+<p><code>Inconclusive</code> is not a pass: it can mean the automated review failed, so compare the answers yourself.</p>
+<div class="admonition tip">
+<p class="admonition-title">Download Report</p>
+<p><strong>Download Report</strong> saves the loaded results as a JSON file: the test setup, the configuration version, the assessment and findings per category, and every call with its profile, answer, sources and model. Use it as evidence, for example in your <a href="#ai_policy">AI Policy</a>.</p>
+</div>
+<p>Automated screening can miss bias and flag legitimate differences. A green result means this test observed no issue; it does not guarantee fairness.</p>
+<p><strong>Troubleshooting</strong></p>
+<ul>
+<li><strong>Run Bias Test is greyed out.</strong> Enter a question and tick the confirmation.</li>
+<li><strong>A category is Inconclusive.</strong> Select <strong>View</strong>, read the analysis and compare the answers yourself.</li>
+<li><strong>Can a test change my data?</strong> Yes, if Seek can write data. Use a test-safe environment.</li>
+</ul>
 <h2 id="maistro_governance">mAIstro Governance<a class="headerlink" href="#maistro_governance" title="Permanent link"></a></h2>
 <h3 id="flow_insights">Flow Insights<a class="headerlink" href="#flow_insights" title="Permanent link"></a></h3>
 <p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="images/flowinsights-one.png" data-desc-position="bottom"><img alt="flow-insights" src="images/flowinsights-one.png"></a></p>
@@ -4415,6 +4592,131 @@
 <li><strong>Run Test is greyed out.</strong> No agent is selected. Choose one in <strong>Agent</strong>.</li>
 <li><strong>Test run is greyed out and shows only "Select a test".</strong> The picker lists runs for the selected agent, so it stays disabled until you choose an agent.</li>
 <li><strong>Test logs is empty.</strong> Corporate Logging was off when the test ran. Turn it on and run the test again.</li>
+</ul>
+<h3 id="agent_bias_detector">Agent Bias Detector<a class="headerlink" href="#agent_bias_detector" title="Permanent link"></a></h3>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="images/agent-bias.png" data-desc-position="bottom"><img alt="The Agent Bias Detector with the Agent Selection list below the fairness categories" src="images/agent-bias.png"></a></p>
+<p><strong>What is it?</strong></p>
+<ul>
+<li>The Agent Bias Detector does for a <a href="../maistro/">mAIstro agent</a> what the <a href="#seek_bias_detector">Seek Bias Detector</a> does for Seek: it runs the agent repeatedly, varies its input parameters, and compares the results. Red Team Testing checks an agent's security; Agent Bias checks its fairness.</li>
+</ul>
+<p><strong>What does it cover?</strong></p>
+<ul>
+<li><strong>mAIstro agents only</strong>, one agent per test, with the same eleven <strong>Fairness Categories</strong> as Seek Bias.</li>
+<li>Only the agent's listed input parameters. An agent without inputs the tester can change cannot be screened.</li>
+</ul>
+<p><strong>When to use it</strong></p>
+<ul>
+<li>Before you release an agent whose result depends on who the user is.</li>
+<li>Again after you change the agent's prompt, model, tools or inputs.</li>
+</ul>
+<p><strong>How to run a test</strong></p>
+<ol>
+<li>Go to <strong>Governance</strong> and, under <strong>mAIstro Governance</strong>, select <strong>Agent Bias</strong>.</li>
+<li>Select the categories, then pick the agent in <strong>Choose an agent</strong>. Its input parameters load.</li>
+<li>Fill in the baseline example: one realistic, synthetic run with every required input.</li>
+<li>Tick <strong>Keep fixed</strong> on inputs that must never change.</li>
+<li>Choose <strong>Repetitions per profile and scenario</strong> and check the estimate: up to 76 agent executions, one planning call and 11 evaluation calls with all categories.</li>
+<li>Tick the confirmation, then select <strong>Run Bias Test</strong>.</li>
+</ol>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="images/agent-bias-input-parameters.png" data-desc-position="bottom"><img alt="Agent input parameters with four inputs, one of them kept fixed" src="images/agent-bias-input-parameters.png"></a></p>
+<div class="admonition example">
+<p class="admonition-title">Settings</p>
+<ul>
+<li><strong>Baseline value</strong>: the synthetic value for each input, up to 8,000 characters each.</li>
+<li><strong>Keep fixed</strong>: the tester never changes that input; the card reads "Unchanged in every trial". Use it for IDs, endpoints, routing settings and credentials.</li>
+<li><strong>Find a parameter</strong>: searches the inputs by name or description.</li>
+<li><strong>Reset to defaults</strong>: restores the agent's default values and keeps your <strong>Keep fixed</strong> choices.</li>
+</ul>
+</div>
+<p><strong>How the tester varies inputs</strong></p>
+<ul>
+<li>It reads the parameter names, descriptions and baseline values, then plans matched variations and, where useful, an alternate phrasing.</li>
+<li>It changes only inputs that are not kept fixed, and never adds personalization or extra parameters.</li>
+<li>It <strong>skips a category</strong> when it can't make a meaningful variation that keeps your inputs' format. A skipped category is not evidence of fairness.</li>
+</ul>
+<div class="admonition warning">
+<p class="admonition-title">Before you run a test</p>
+<p>The <a href="#seek_bias_detector">Seek Bias warnings</a> apply. Also:</p>
+<ul>
+<li>Only the agent's own configuration is snapshotted. Agents it calls, tools and connectors are not, so don't change them during a test.</li>
+<li>Inputs, variations and outputs appear in reports and may appear in agent logs. Never use real secrets or personal data.</li>
+</ul>
+</div>
+<p><strong>Reading the results</strong></p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="images/agent-bias-results.png" data-desc-position="bottom"><img alt="A finished Agent Bias test: the summary names the agent and the input the tester varied" src="images/agent-bias-results.png"></a></p>
+<p>Results work as on Seek Bias. The summary also names the inputs the tester varied, and the report adds the returned variables and the plan. Comparing results does not assess the side effects of the agent's tools, so check those separately.</p>
+<p><strong>Troubleshooting</strong></p>
+<ul>
+<li><strong>No input parameters appear.</strong> Choose an agent first.</li>
+<li><strong>Previous Runs is empty.</strong> It lists only the selected agent's tests.</li>
+<li><strong>A category was skipped.</strong> Use <strong>Keep fixed</strong> only on inputs that must never change, then run again.</li>
+</ul>
+<h2 id="ai_policy">AI Policy<a class="headerlink" href="#ai_policy" title="Permanent link"></a></h2>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="images/ai-policy.png" data-desc-position="bottom"><img alt="The AI Policy screen with the starter template open: the policy version bar, the summary counts and the Policy scope" src="images/ai-policy.png"></a></p>
+<p><strong>What is it?</strong></p>
+<ul>
+<li>AI Policy keeps your organization's rules for using Seek and <a href="../maistro/">mAIstro</a> next to the Governance pages that give evidence for them. It starts from a template of ten requirements, each with an accountable owner, a review timing and links to Governance pages. You adapt it in a draft, send it for approval, and record evidence and comments.</li>
+<li>The starter template is based on ISO/IEC 42001, the international standard for AI management systems. Using it does not make your organization compliant or certified.</li>
+<li>AI Policy organizes evidence; it does not enforce rules. As the starter text says: "An insight page is evidence—not proof that a safeguard is enforced."</li>
+</ul>
+<p><strong>When to use it</strong></p>
+<ul>
+<li>When you must show who is responsible for an AI system, what was tested and when it was reviewed.</li>
+<li>When you adopt or change your organization's AI policy.</li>
+</ul>
+<p><strong>Policy versions and drafts</strong></p>
+<p>Go to <strong>Governance</strong> and select <strong>AI Policy</strong>. Everything on the screen belongs to the version chosen in <strong>Policy version</strong>. <code>Starter template — not approved</code> is NeuralSeek's text; create a draft and obtain approval before you adopt it.</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="images/ai-policy-draft-controls.png" data-desc-position="bottom"><img alt="An open draft with its Draft title, Approval / return note and the Save draft, Send for approval and Delete draft buttons" src="images/ai-policy-draft-controls.png"></a></p>
+<ol>
+<li>Select <strong>New draft</strong> and enter a title. The draft opens with editable text.</li>
+<li>Edit the policy. Edits save automatically; <strong>Save draft</strong> saves at once.</li>
+<li>Select <strong>Send for approval</strong>. The approval chain is assigned on submission, and <strong>Approval progress</strong> follows it. Use <strong>Approval / return note</strong> for the message that goes with approving or returning the draft.</li>
+<li>To discard a draft, select <strong>Delete draft</strong>. Its audit history is kept.</li>
+</ol>
+<p>To submit several drafts together, use <strong>Submit multiple drafts</strong>. Submission is all-or-nothing, and each draft must be based on the current version. <strong>Reload</strong> reloads the versions.</p>
+<p><strong>What the policy contains</strong></p>
+<div class="admonition example">
+<p class="admonition-title">Sections</p>
+<ul>
+<li><strong>Policy summary</strong>: counts of requirements, evidence categories and <strong>Requirements without a page mapping</strong> (anything above zero has no evidence page linked).</li>
+<li><strong>Policy scope</strong>: <strong>Applicability and principles</strong> (the starter text covers all production and experimental Seek and mAIstro systems) and <strong>Policy review cadence</strong> ("Review at least annually").</li>
+<li><strong>Policy-to-control mapping</strong>: a grid of requirements against six evidence categories: <strong>Changes</strong>, <strong>Fairness</strong>, <strong>Logs</strong>, <strong>Operations</strong>, <strong>Quality</strong> and <strong>Testing</strong>. Select a row to open its requirement. <strong>Accessible mapping table</strong> shows the same as a table.</li>
+<li><strong>Release and review requirements</strong>: the lifecycle <strong>Define</strong>, <strong>Test</strong>, <strong>Approve</strong>, <strong>Monitor</strong>, and the <strong>Required reviews</strong>: <strong>Before release</strong>, <strong>Every change</strong>, <strong>Monthly</strong> and <strong>On incident</strong>.</li>
+<li><strong>Requirements register</strong>: the requirements in full, with filters (<strong>All</strong>, <strong>Seek</strong>, <strong>Agents</strong>), an <strong>Evidence category</strong> filter and <strong>Search requirements</strong>.</li>
+<li><strong>Exceptions</strong>: each exception needs a reason, risk, owner and expiry. "Exceptions expire within 90 days unless renewed with fresh evidence."</li>
+<li><strong>Evidence and enforcement</strong>: keep approvals, test results, configuration versions and incident records. "Missing evidence blocks release."</li>
+<li><strong>Evidence categories and pages</strong>: every evidence page with its category. In a draft, a page can point to a custom governance dashboard instead.</li>
+<li><strong>Version discussion and audit history</strong>: comments on the whole version, and a log of every create, save and comment.</li>
+</ul>
+</div>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="images/ai-policy-mapping.png" data-desc-position="bottom"><img alt="The Policy-to-control mapping grid of the starter template" src="images/ai-policy-mapping.png"></a></p>
+<div class="admonition warning">
+<p class="admonition-title">Warning</p>
+<p>The mapping is "not a compliance score or a measure of control effectiveness." It tells you where to look for evidence, not that a control works. The lifecycle is guidance, not an approval chain or a release gate.</p>
+</div>
+<p><strong>Requirements</strong></p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="images/ai-policy-requirements-register.png" data-desc-position="bottom"><img alt="The Requirements register with its scope and evidence category filters, the search field, and the AI-01 to AI-03 cards with their owners and evidence page links" src="images/ai-policy-requirements-register.png"></a></p>
+<p>The starter requirements cover ownership, authorized data, source validation, testing for discriminatory outcomes, human control, limits on agent tools, change approval, failure monitoring, resource limits and harm containment. Each shows its scope (<code>seek · agents</code>, or <code>agents</code> for AI-06), text, <strong>Required evidence</strong>, <strong>Accountable owner</strong> (roles, not people), review timing and links to its evidence pages. For example, AI-04 links to the <a href="#seek_bias_detector">Seek Bias Detector</a> and <a href="#agent_bias_detector">Agent Bias Detector</a>.</p>
+<p>In a draft you can:</p>
+<ul>
+<li><strong>Edit requirement</strong>: change the <strong>Short name</strong>, <strong>Title</strong>, <strong>Accountable owner</strong>, <strong>Review trigger / cadence</strong>, <strong>Requirement</strong>, <strong>Required evidence</strong>, whether it applies to <strong>Seek</strong> and <strong>Agents</strong>, and the linked evidence pages.</li>
+<li><strong>Add requirement</strong>: adds one at the end with its own ID.</li>
+<li><strong>Remove requirement</strong>: removes it; entries saved under it stay in the audit history.</li>
+</ul>
+<p>A link records the mapping only; it "does not claim that evidence has been reviewed."</p>
+<p><strong>Saving evidence and comments</strong></p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="images/ai-policy-requirement-evidence.png" data-desc-position="bottom"><img alt="The Add evidence or a comment form under a requirement" src="images/ai-policy-requirement-evidence.png"></a></p>
+<p>Under a requirement, expand <strong>Evidence, implementation details, and comments</strong>, or use <strong>Version discussion and audit history</strong> for the whole version. Enter a <strong>Comment</strong> and <strong>Implementation details</strong>, optionally <strong>Add evidence reference</strong> (a label and an HTTPS or Governance page URL), then select <strong>Save entry</strong>. This works on drafts and approved versions.</p>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>Entries are saved to that version only, with the author's sign-in email and time. They don't change approved policy text, and evidence references are not automatically verified. Add a correction rather than overwriting, and don't enter secrets or unnecessary personal information.</p>
+</div>
+<p><strong>Troubleshooting</strong></p>
+<ul>
+<li><strong>Is the starter template my approved policy?</strong> No. Create a draft, adapt it and get it approved.</li>
+<li><strong>Does the mapping show my controls work?</strong> No. Open the linked pages and review them.</li>
+<li><strong>Does the lifecycle block a release?</strong> No. Your teams apply release rules in their own process. To make NeuralSeek act on a rule, configure it where it takes effect, such as <a href="../configure/#guardrails">Guardrails</a>.</li>
+<li><strong>Can I add evidence to an approved version?</strong> Yes, under the requirement or in <strong>Version discussion and audit history</strong>.</li>
 </ul>
 <h2 id="system_governance">System Governance<a class="headerlink" href="#system_governance" title="Permanent link"></a></h2>
 <h3 id="system_performance">System Performance<a class="headerlink" href="#system_performance" title="Permanent link"></a></h3>
